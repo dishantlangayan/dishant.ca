@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 600" font-family="Inter, Helvetica, Arial, sans-serif" role="img" aria-label="The sc CLI contains built-in platform commands, the bundled broker plugin and optional plugins installed on demand; all depend on the sc-cli-core library, and call the Solace Cloud REST API or the broker management API">
+<title>The sc CLI contains built-in platform commands, the bundled broker plugin and optional plugins installed on demand; all depend on the sc-cli-core library, and call the Solace Cloud REST API or the broker management API</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="920" height="600" fill="#ffffff"/>
+<text x="460" y="40" text-anchor="middle" font-size="24" font-weight="700" fill="#1e293b">How the Solace Cloud CLI fits together</text>
+<rect x="310" y="60" width="300" height="44" rx="8" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="460" y="88" text-anchor="middle" font-size="15" font-weight="600" fill="#1e293b">You: terminal, scripts, CI/CD</text>
+<line x1="460" y1="104" x2="460" y2="136" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="140" width="840" height="200" rx="18" fill="#eef0fd" stroke="#4f46e5" stroke-width="2"/>
+<text x="460" y="170" text-anchor="middle" font-size="17" font-weight="700" fill="#4338ca">sc (Solace Cloud CLI)</text>
+<rect x="70" y="188" width="240" height="126" rx="10" fill="#fff" stroke="#4f46e5" stroke-width="2"/>
+<text x="190" y="222" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">Platform commands</text>
+<text x="190" y="248" text-anchor="middle" font-size="14" fill="#475569">account · platform</text>
+<text x="190" y="270" text-anchor="middle" font-size="14" fill="#475569">missionctrl</text>
+<text x="190" y="298" text-anchor="middle" font-size="13" font-weight="600" fill="#4338ca">built in</text>
+<rect x="340" y="188" width="240" height="126" rx="10" fill="#fff" stroke="#0d9488" stroke-width="2"/>
+<text x="460" y="222" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">Broker plugin</text>
+<text x="460" y="248" text-anchor="middle" font-size="14" fill="#475569">sc-plugin-broker</text>
+<text x="460" y="270" text-anchor="middle" font-size="14" fill="#475569">queues · profiles · ACLs</text>
+<text x="460" y="298" text-anchor="middle" font-size="13" font-weight="600" fill="#0f766e">bundled, or standalone</text>
+<rect x="610" y="188" width="240" height="126" rx="10" fill="#fff" stroke="#d97706" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="730" y="222" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">More plugins</text>
+<text x="730" y="248" text-anchor="middle" font-size="14" fill="#475569">sc plugins install …</text>
+<text x="730" y="270" text-anchor="middle" font-size="14" fill="#475569">add only what you need</text>
+<text x="730" y="298" text-anchor="middle" font-size="13" font-weight="600" fill="#b45309">on demand</text>
+<line x1="190" y1="314" x2="190" y2="374" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<line x1="460" y1="314" x2="460" y2="374" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<line x1="730" y1="314" x2="730" y2="374" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="378" width="840" height="72" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="460" y="406" text-anchor="middle" font-size="17" font-weight="700" fill="#1e293b">sc-cli-core</text>
+<text x="460" y="432" text-anchor="middle" font-size="14" fill="#475569">Base command classes · encrypted token storage · API endpoint URLs</text>
+<line x1="235" y1="450" x2="235" y2="484" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<line x1="685" y1="450" x2="685" y2="484" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<rect x="70" y="488" width="330" height="62" rx="10" fill="#eef0fd" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="235" y="514" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Solace Cloud REST API</text>
+<text x="235" y="536" text-anchor="middle" font-size="13" fill="#475569">orgs, environments, broker services</text>
+<rect x="520" y="488" width="330" height="62" rx="10" fill="#e6f6f4" stroke="#0d9488" stroke-width="1.5"/>
+<text x="685" y="514" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Broker management API (SEMP)</text>
+<text x="685" y="536" text-anchor="middle" font-size="13" fill="#475569">cloud, software or self-managed brokers</text>
+<text x="460" y="584" text-anchor="middle" font-size="15" fill="#475569">Shared plumbing lives once in the core; commands ship in the CLI or as plugins.</text>
+</svg>
