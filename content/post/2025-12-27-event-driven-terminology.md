@@ -137,6 +137,4 @@ The producer publishes once. Each queue picks up the events matching its subscri
 
 ## Wrapping up
 
-That's the core vocabulary: events and commands, streams, messages and brokers, topics and queues, clients and quality of service. Get a team agreeing on these words and design conversations get noticeably shorter.
-
-This is the vendor-neutral half of a pair. The companion post maps these ideas onto Solace Event Broker terms such as message VPNs, client profiles and topic endpoints. After that, the EDA Design Patterns series puts the vocabulary to work, starting with how to be distributed.
+That's the core vocabulary: events and commands, streams, messages and brokers, topics and queues, clients and quality of service. If you're just learning EDA, this is the basic vocabulary to know, and it will help you have better design conversations with your teams.
