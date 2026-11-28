@@ -47,3 +47,19 @@ header.intro-header.post-header > .container { position: relative; z-index: 1; }
 header.intro-header.post-header .post-heading h1,
 header.intro-header.post-header .post-heading .subheading,
 header.intro-header.post-header .post-heading .meta { text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5); }
+
+/* Post tables: the theme's bootstrap.min.css centres cells and uses a fixed
+   layout (equal-width columns). Left-align text and let columns size to their
+   content, so a long description column gets the most room. Bootstrap's
+   .table-responsive also stops cells wrapping on phones; let them wrap. */
+.post-container table { table-layout: auto; }
+.post-container th,
+.post-container td { text-align: left; vertical-align: top; white-space: normal !important; }
+/* The last column is the description in our tables: keep it the widest. */
+.post-container th:last-child,
+.post-container td:last-child { width: 50%; }
+@media (max-width: 600px) {
+  .post-container table { font-size: 14px; }
+  .post-container th,
+  .post-container td { padding: 6px 8px; }
+}
