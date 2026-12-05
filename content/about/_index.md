@@ -26,3 +26,9 @@ Throughout my career, the developer inside me hasn't gone away, and I still writ
 When I'm not in front of a computer, I love to [travel](https://www.tripadvisor.ca/TravelMap-a_uid.4D9E15C7214416E91BF484EFD77D3B4B) (there is so much to explore in this world) and maybe get some time on my guitar, which I learned during the pandemic.
 
 I hope you enjoy the content I publish and share. You can get in touch with me through [my LinkedIn](https://www.linkedin.com/in/dishantlangayan/).
+
+> **A note on how I use AI:**
+>- All my blog posts are created from my ideas, detailed notes, courses, or recorded talks I have given previously.   
+>- Once I have drafted the post, I use Claude to review, check for grammar, spelling, and update any sentences as needed.
+>- I use Claude to generate all my diagrams and post images. These are often based on diagrams I had on slides in the past, or my ideas that I then tell Claude in natural langauge on how the image should look like.
+>- Finally I tell Claude to run the blog site locally, test if everything builds correctly, and commit to my Github repo.
