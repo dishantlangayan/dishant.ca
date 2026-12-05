@@ -9,7 +9,7 @@ tags: ["design-patterns", "event-driven-architecture", "distributed-systems", "p
 categories: ["eda-design-patterns"]
 series: ["EDA Design Patterns"]
 series_total: 3
-draft: true
+draft: false
 ---
 
 > **TL;DR**
@@ -20,7 +20,7 @@ draft: true
 
 <!--more-->
 
-My first encounter with design patterns was in my university days, learning about software engineering. I came across a very popular book back then, which by now has long been forgotten. It was called "Design Patterns: Elements of Reusable Object-Oriented Software", published in 1994. It was a foundational software engineering book by authors who were famously referred to as the Gang of Four. The book helped me early in my career to solve commonly occurring problems when writing software. Countless programs have been written using these patterns, all of which has fed into training today's AI coding models, yet most people don't think about them when vibe-coding. But design patterns are still very relevant for guiding AI coding models, as they provide architectural guardrails that keep AI-generated code from turning into an unmanageable tangle. Implementing the right pattern for the right problem will help your code survive beyond the prototype.
+My first encounter with design patterns was in my university days, learning about software engineering. I came across a very popular book back then called "Design Patterns: Elements of Reusable Object-Oriented Software", which was published in 1994. It was a foundational software engineering book by authors who were famously referred to as the Gang of Four. The book helped me early in my career to solve commonly occurring problems when writing software. Countless programs have been written using these patterns, all of which has fed into training today's AI coding models, yet most people don't think about them when vibe-coding. But design patterns are still very relevant for guiding AI coding models, as they provide architectural guardrails that keep AI-generated code from turning into an unmanageable tangle. Implementing the right pattern for the right problem will help your code survive beyond the prototype.
 
 Just as those design patterns solved common problems in software engineering, event-driven architecture (EDA) brings its own set of common challenges and problems that can be solved by reusable patterns. In this blog series I will talk about patterns that I have come across the most in EDA.
 
