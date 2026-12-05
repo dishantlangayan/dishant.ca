@@ -17,7 +17,7 @@
         {{ range $pages }}
           <li>{{ if eq .RelPermalink $cur.RelPermalink }}<strong>{{ .Title }}</strong> <span class="series-here">(you are here)</span>{{ else }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</li>
         {{ end }}
-        {{ range seq (add (len $pages) 1) $total }}<li class="series-soon">Coming soon</li>{{ end }}
+        {{ if lt (len $pages) (int $total) }}{{ range seq (add (len $pages) 1) $total }}<li class="series-soon">Coming soon</li>{{ end }}{{ end }}
       </ol>
     </details>
   </aside>
